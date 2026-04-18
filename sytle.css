@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+h2 {
+    font-size: clamp(52px, 5.2vw, 72px);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    color: #fff;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    text-shadow: 3px 4px 12px rgb(230, 130, 16);
+}
+
+h3 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.06em;
+    color: #fff;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    text-shadow: 3px 4px 12px rgb(230, 130, 16);
+}
+
+
+.wrap {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    background: #000;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    /*background-size: cover;*/
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    min-height: 100vh;
+    background: #000;
+}
+
+.conteiner {
+    padding: 20px;
+    background-color: rgba(60, 10, 0, 0.384);
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 100px 100px 100px 70px;
+    box-shadow: 3px 4px 12px rgb(230, 130, 16);
+}
+
+.buttons {
+    margin: 30px 0;
+    display: flex;
+    gap: 40px;
+}
+
+.player {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    flex-direction: column;
+    color: rgb(255, 255, 255);
+}
+
+button {
+    padding: 20px;
+    font-size: 50px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: opacity 0.5s ease-in-out;
+
+}
+
+button:hover {
+    opacity: 0.7;
+}
+
+#pedra {
+    background-color: #ff6600;
+}
+
+#papel {
+    background-color: #ff9900;
+}
+
+#tesoura {
+    background-color: #fffb02;
+}
+
+p {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: rgb(255, 255, 255)
+}
+
+.your-score span {
+    color: #ff6600
+}
+
+.machine-score span {
+    color: rgb(249, 253, 1)
+}
